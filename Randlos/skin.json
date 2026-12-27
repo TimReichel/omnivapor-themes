@@ -1,0 +1,182 @@
+{
+  "name": "Randlos",
+  "author": "Tim",
+  "description": "Dark, calm, uncluttered. The game art provides the color.",
+  "version": "1.4",
+  "UseDefaultPatches": true,
+  "Conditions": {
+    "Accent color": {
+      "description": "Play button, selection, switches and bars. White leaves Steam's blue on switches and links.",
+      "formerly": {
+        "name": "Akzentfarbe",
+        "values": {
+          "Weiß": "White",
+          "Blau": "Blue",
+          "Türkis": "Teal",
+          "Grün": "Green",
+          "Rot": "Red",
+          "Violett": "Violet",
+          "Eigener Farbton": "Own hue"
+        }
+      },
+      "default": "White",
+      "values": {
+        "White": {},
+        "Blue": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-blue.css"
+          }
+        },
+        "Teal": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-teal.css"
+          }
+        },
+        "Green": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-green.css"
+          }
+        },
+        "Gold": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-gold.css"
+          }
+        },
+        "Orange": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-orange.css"
+          }
+        },
+        "Red": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-red.css"
+          }
+        },
+        "Pink": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-pink.css"
+          }
+        },
+        "Violet": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-violet.css"
+          }
+        },
+        "Own hue": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-own.css"
+          }
+        }
+      }
+    },
+    "Own hue": {
+      "description": "Only works with the accent color \"Own hue\": 20 red, 90 gold, 150 green, 250 blue, 300 violet, 350 pink",
+      "formerly": {
+        "name": "Eigener Farbton"
+      },
+      "default": 250,
+      "slider": {
+        "cssVariable": "--rl-slider",
+        "min": 0,
+        "max": 360,
+        "step": 5,
+        "unit": ""
+      }
+    },
+    "Compact mode": {
+      "description": "Less spacing and a flatter header image in the library, more entries at a glance",
+      "formerly": {
+        "name": "Kompaktmodus"
+      },
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "compact.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Wide headings": {
+      "description": "Set titles in the wide Archivo",
+      "formerly": {
+        "name": "Breite Überschriften"
+      },
+      "default": "yes",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "wide.css"
+          }
+        },
+        "no": {}
+      }
+    }
+  },
+  "Patches": [
+    {
+      "MatchRegexString": ".GamepadMode",
+      "TargetCss": "bigpicture.custom.css"
+    },
+    {
+      "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+      "TargetCss": "store.css"
+    },
+    {
+      "MatchRegexString": "https://steamcommunity\\.com/.*",
+      "TargetCss": "community.css"
+    }
+  ]
+}

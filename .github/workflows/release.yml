@@ -1,0 +1,28 @@
+# If a theme on main has a new version in its skin.json, it is packed and released.
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    # While the repository is private, nobody could download the result.
+    if: github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    concurrency: release
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Release new versions
+        run: |
+          for f in */skin.json; do
+            theme=$(dirname "$f")
+            v=$(jq -r .version "$f")
+            tag="$theme-$v"
+            if gh release view "$tag" >/dev/null 2>&1; then continue; fi
+            zip -qr "$theme.zip" "$theme"
+            gh release create "$tag" "$theme.zip" --target "$GITHUB_SHA" --title "$theme $v" --notes 'Unpack into %APPDATA%\Omnivapor\themes. The README of the theme says which version of Omnivapor it needs.'
+          done

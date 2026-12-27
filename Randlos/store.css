@@ -1,0 +1,20 @@
+@import "omnivapor:recolored";
+@import "web-common.css";
+body.v6:not(.seasonal_sale){background:var(--rl-ground)}
+.game_page_background_ctn{background-image:none!important}
+.glance_tags_label,.glance_ctn .subtitle{color:var(--rl-text-2)!important}
+.game_background_lighten,.page_header_ctn.search,.page_header_ctn .search{background-image:none!important}
+.banner_open_in_steam{background:var(--rl-surface)}
+/* Game page in the store */
+.apphub_AppName{font-weight:700}
+.block_bg,.game_background_glow,.queue_overflow_ctn,.glance_ctn{background-image:none}
+.game_area_purchase_game{border-radius:var(--rl-radius);background:var(--rl-surface)}
+.game_area_purchase_game.demo_above_purchase{background:var(--rl-surface)}
+h2.gradientbg,.game_area_description h2,.game_page_autocollapse h2{background:none;text-transform:none;letter-spacing:0;font-weight:700;color:var(--rl-text)}
+.game_header_image_full,.highlight_player_item,.highlight_screenshot img{border-radius:6px}
+.glance_tags .app_tag,.popular_tags .app_tag{border-radius:6px}
+/* Search and lists */
+.search_result_row,.tab_item{border-radius:8px;overflow:hidden}
+.search_capsule img,.tab_item_cap_img{border-radius:6px 0 0 6px}
+.block_header{background:none!important;color:var(--rl-text)!important;font-weight:700}
+.home_page_content h2,.home_section_title{text-transform:none!important;letter-spacing:0!important}

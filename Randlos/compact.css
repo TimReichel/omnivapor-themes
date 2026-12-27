@@ -1,0 +1,28 @@
+/* Compact mode: less spacing. Steam calculates the row height of the game list and the size of the game tiles itself, they stay. */
+
+/* Sidebar */
+.B9s47JCLQwQ-{height:28px}
+._74kpZ34FrZw-{padding-block-start:2px}
+._74kpZ34FrZw- .RcfQhG7l5pc-{height:28px}
+.jMO7czlJARs-{margin-block:4px 4px}
+.jMO7czlJARs- .S-tynbigxQA-,.jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase{min-height:28px;height:28px}
+.jMO7czlJARs- .CZ3RkTDychM-{height:28px}
+
+/* Library home */
+.E7wIk29vQGI- .p0oatbGjOv4-{padding-block:0}
+.tnPNdVoAYFw-,.HgAA6kqj8wo- .DialogDropDown_CurrentDisplay{font-size:15px}
+
+/* Game page: flatter header image, except in full screen view */
+.i9KcRmbfbvg-:not(.i9nCLUP83y4-,.h5Ihk5Z6UJM-,.N7OpGIp-XYQ-){--header-height:min(15vw,210px)!important;max-height:210px}
+.i9KcRmbfbvg-:not(.i9nCLUP83y4-,.h5Ihk5Z6UJM-,.N7OpGIp-XYQ-) .rzNYjeGJ-u8-{max-height:210px}
+.Rj-AgYx4Awo- .PbWfCuawz0Q-{height:260px}
+.pPDrGEY0Zu4-{margin-bottom:10px}
+.EbDIB4Z1fD4-{margin-block:4px}
+.xtBr-L5Owus- .JGvla4ojsWc-,.JGvla4ojsWc-{font-size:15px}
+.BGEtRLmyj4E-{margin-bottom:6px;padding-top:0}
+.gD19oc1L2Rg-{margin-top:6px}
+/* News with a picture: half the height */
+.iu02kPaiRx4-{height:112px}
+.SpRtv0wS-7M-{padding:8px}
+.OGViVfMoivg-{width:182px;height:96px;padding-inline-end:10px}
+.OGViVfMoivg- img{width:100%;height:100%;object-fit:cover}

@@ -1,0 +1,8 @@
+@import "omnivapor:recolored";
+@import "web-common.css";
+body{background-color:var(--rl-ground)!important;background-image:none!important}
+.apphub_HeaderBottomBG{background-image:none!important;background-color:var(--rl-surface)}
+.discussionSearchTextContainer,.discussionSearchTextContainer::before{background-image:none!important}
+.discussionSearchTextContainer{background:var(--rl-surface)!important;border-radius:8px}
+.rightbox_list_selection_background{background:rgba(255,255,255,.12)!important;border-radius:8px}
+.forum_topic{border-radius:8px}

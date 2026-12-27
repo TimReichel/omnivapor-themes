@@ -1,0 +1,20 @@
+/* Applies to store and community */
+@import "font.css";
+:root{--rl-ground:#0c0d0f;--rl-surface:rgba(255,255,255,.055);--rl-text:#f3f3f1;--rl-text-2:#b4b7bc;--rl-accent:#f3f3f1;--rl-radius:10px;--rl-width:112%}
+html{background:var(--rl-ground)}
+body,body *:not(code,pre,kbd,pre *){font-family:"Randlos","Motiva Sans","Noto Sans",Arial,sans-serif!important}
+h1,h2,h3,.apphub_AppName,.pageheader,.home_page_content>h2{font-stretch:var(--rl-width)}
+::selection{background:var(--rl-accent);color:var(--rl-ground)}
+div#global_header .menuitem.supernav_active{background:none;color:var(--rl-text)}
+div#global_header .menuitem.supernav_active::after{background:var(--rl-accent)}
+/* Buttons: all equally round. Green for buying and discounts stays. */
+.btn_small,.btn_medium,.btn_large,.btnv6_blue_hoverfade,.btnv6_blue_hoverfade>span,.btn_medium>span,.btn_small>span,.btn_large>span,.btn_green_steamui,.btn_green_steamui>span,.game_purchase_action_bg,.DialogButton{border-radius:8px!important}
+.btn_darkblue_white_innerfade,.btn_darkblue_white_innerfade>span{background:rgba(255,255,255,.12)!important}
+.btn_darkblue_white_innerfade:hover>span{background:rgba(255,255,255,.2)!important}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:var(--rl-ground)}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border:3px solid transparent;background-clip:padding-box;border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background-color:rgba(255,255,255,.4)}
+/* Only with an accent color chosen: otherwise --steam-blue-* does not exist and the fallback applies */
+.btnv6_blue_hoverfade:not(.btn_disabled):hover,.btnv6_blue_hoverfade:not(.btn_disabled):hover>span{background:var(--steam-blue-surface,rgba(255,255,255,.2))!important;color:#fff!important}
+a:focus-visible,button:focus-visible{outline-color:var(--rl-accent)}

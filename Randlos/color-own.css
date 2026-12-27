@@ -1,0 +1,3 @@
+/* --rl-slider comes from the slider "Own hue" */
+@import "accent.css";
+:root{--rl-hue:var(--rl-slider,250)}

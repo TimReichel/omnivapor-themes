@@ -1,0 +1,17 @@
+/* All shades of the accent color, from one hue (--rl-hue) and its saturation (--rl-chroma).
+   Light shades carry dark text (play button, selection), the middle ones replace Steam's blue and carry white text. */
+:root{
+  --rl-chroma:.135; --rl-lightness:.8;
+  --rl-accent:oklch(var(--rl-lightness) var(--rl-chroma) var(--rl-hue)); --rl-accent-light:oklch(calc(var(--rl-lightness) + .07) calc(var(--rl-chroma)*.75) var(--rl-hue));
+  --steam-blue-text:oklch(.78 var(--rl-chroma) var(--rl-hue));
+  --steam-blue-surface:oklch(.59 var(--rl-chroma) var(--rl-hue)); --steam-blue-light:oklch(.65 var(--rl-chroma) var(--rl-hue)); --steam-blue-deep:oklch(.46 calc(var(--rl-chroma)*.85) var(--rl-hue));
+}
+:root{
+  --color-blue-1:oklch(.18 .02 var(--rl-hue)); --color-blue-2:oklch(.21 .025 var(--rl-hue)); --color-blue-3:oklch(.27 .05 var(--rl-hue));
+  --color-blue-4:oklch(.31 .07 var(--rl-hue)); --color-blue-5:oklch(.35 .08 var(--rl-hue)); --color-blue-6:oklch(.4 .085 var(--rl-hue));
+  --color-blue-7:oklch(.47 .1 var(--rl-hue)); --color-blue-8:var(--steam-blue-surface); --color-blue-9:var(--steam-blue-surface);
+  --color-blue-10:var(--steam-blue-light); --color-blue-11:var(--steam-blue-text); --color-blue-12:oklch(.93 .04 var(--rl-hue));
+}
+/* Icons with their blue built in */
+stop[stop-color="#1A9FFF" i]{stop-color:var(--steam-blue-text)} stop[stop-color="#1465CF" i]{stop-color:var(--steam-blue-surface)}
+[fill="#1A9FFF" i]{fill:var(--steam-blue-text)}

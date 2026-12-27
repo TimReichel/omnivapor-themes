@@ -1,0 +1,90 @@
+/* Randlos: everything beyond plain recoloring. Color values are up here. */
+:root{
+  --rl-ground:#0c0d0f; --rl-surface:rgba(255,255,255,.055); --rl-surface-light:rgba(255,255,255,.1);
+  --rl-text:#f3f3f1; --rl-text-2:#b4b7bc; --rl-accent:#f3f3f1; --rl-accent-light:#fff; --rl-radius:10px; --rl-width:100%;
+  --font-family:"Randlos","Motiva Sans","Noto Sans",Helvetica,sans-serif;
+}
+body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
+
+/* One continuous background for title bar, sidebar and footer */
+.q3O-Z2poN58-,.d6lC1DgobB8-,._1vRnipgcEJM-,.jsz9DAW75D8-,.OMX-rn-oGME-,._--1xTZwIX4E-{background:var(--rl-ground)!important}
+.OnJ8dHEJeWk-,._5vCM-W9orgY-{background:var(--rl-ground)}
+
+/* Main navigation */
+._9i6wly5eFP8- ._7Ncqx72nJZs-{text-transform:none;font-size:16px;font-weight:600;letter-spacing:0;color:var(--rl-text-2)}
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-{color:var(--rl-text);text-shadow:none;font-weight:600}
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-::after{background:var(--rl-accent);height:2px;margin-top:2px}
+
+/* Sidebar */
+.B9s47JCLQwQ-{border-radius:8px;overflow:hidden}
+.B9s47JCLQwQ- .ABwOYJ-0s1c-{opacity:0}
+.RcfQhG7l5pc-,.jMO7czlJARs-{background:var(--rl-surface)!important;border-radius:8px}
+.MSDmMwRUhl8-{background:none!important}
+._4QGmbBWRPhs-{text-transform:none;letter-spacing:0;font-size:13px;font-weight:650;color:var(--rl-text)}
+.ESzo3D8iDho-{color:#8b8f95!important}
+.-RwMs73Mz64-{border-radius:7px}
+.-RwMs73Mz64-:hover{background-color:var(--rl-surface)}
+.ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64-:hover{background-color:var(--rl-accent)!important;box-shadow:none}
+.ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64- span{color:var(--rl-ground)!important;font-weight:600}
+.GGW11AtKLLk- img{border-radius:4px}
+
+/* Game page: the picture fades into the background without an edge */
+.xOfwJtO8ewM-,.CejrUD0B-k8-{background:var(--rl-ground)!important}
+.oAbYPcN6xMk-:not(.EqH7klwhYE0-){mask-image:linear-gradient(#000 50%,transparent)}
+.oAbYPcN6xMk-.EqH7klwhYE0-:not(.ArI6ZTmOyrU-){opacity:0}
+.oAbYPcN6xMk-.ArI6ZTmOyrU-{opacity:.16;mask-image:linear-gradient(transparent,#000 50%,transparent 95%)}
+.Rj-AgYx4Awo- .PbWfCuawz0Q-{backdrop-filter:none;background:linear-gradient(transparent,rgba(12,13,15,.55) 90px,rgba(12,13,15,.55) 60%,transparent)}
+._1SWAgrbh1FA-.nXL8r1X8zLo-{background:none;box-shadow:none}
+.Lh7dHPO6x9M- ._1SWAgrbh1FA-.nXL8r1X8zLo-{background:rgba(12,13,15,.94);backdrop-filter:none}
+.D9tzc6towgs-,.jwmOqyEZJ3c-{background:none!important}
+
+/* Play button: light, equally readable in every state */
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-,:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--rl-accent)!important;color:var(--rl-ground)!important;box-shadow:none!important;text-shadow:none!important;--library-actionbutton-green-icon-hover-fill:#0c0d0f;--library-actionbutton-icon-hover-color:#0c0d0f}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--rl-accent-light)!important}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- .YlC8r-Sh-6g-{color:var(--rl-ground)!important}
+.ucMtLnTJ6s4- .YlC8r-Sh-6g-{text-transform:none;letter-spacing:0;font-weight:700;font-size:20px}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg,:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg *{fill:var(--rl-ground)!important;color:var(--rl-ground)!important}
+.-hiWGIFEsJs- .KdVXoRuMVqo-{border-radius:23px}
+.-hiWGIFEsJs-._9gONNZuvStI- .KdVXoRuMVqo-{border-radius:23px 4px 4px 23px}
+.-hiWGIFEsJs- .HAmKIz4fv-I-{border-radius:4px 23px 23px 4px}
+
+/* Figures next to the play button */
+.uTs6uvkNsJc-{text-transform:none;letter-spacing:0;font-size:13px;color:var(--rl-text-2)}
+._2a1N51LfkC0-{color:var(--rl-text)!important;font-size:14px;font-weight:600}
+._9bDYflwE-1c-{border-radius:50%}
+
+/* Cards: one surface, no borders or light effects */
+.EbDIB4Z1fD4-.zWuReAvfrRg-,.mODD0iSWLEQ-{background:var(--rl-surface);border-image:none;border-color:transparent;border-radius:var(--rl-radius);box-shadow:none}
+.ZuNCnLlCLBQ-{background:none;border-radius:var(--rl-radius)}
+.ZuNCnLlCLBQ-:hover{background:var(--rl-surface)}
+.xHIANR30EtQ-{background:none!important;box-shadow:none!important}
+.dK5e9X-GnA8- .EbDIB4Z1fD4-.zWuReAvfrRg-{background:none}
+.BkYwzsc5k-w- ._3SZtknmYAk4-:not(:hover,:focus-within,.WRThY3KsoNQ-) .ZoCZEWLduxk-{color:var(--rl-text-2)}
+.BkYwzsc5k-w- ._3SZtknmYAk4-{border-radius:8px}
+.xtBr-L5Owus- .JGvla4ojsWc-,.JGvla4ojsWc-{text-transform:none;letter-spacing:0;font-size:17px;font-weight:700;font-stretch:var(--rl-width);color:var(--rl-text)}
+.xtBr-L5Owus-.l03g-bF3byg-{text-transform:none;letter-spacing:0;font-size:13px;color:var(--rl-text-2)}
+.A7rEq-tpG-s-{text-transform:none!important;color:var(--rl-text-2)}
+._6vLkF4KcrXg-,._6-wHo76az40-{font-weight:600;color:var(--rl-text)}
+.OGViVfMoivg- img{border-radius:6px}
+._3hcvNUmPUSU-{background:var(--rl-surface)!important;border-radius:var(--rl-radius)!important;font-style:normal!important}
+
+/* Library home */
+.txLryFC2Jig-,.-Jz-lDb1AVM-,._4jbG0oe2QO4-{background:var(--rl-ground)!important}
+.tnPNdVoAYFw-,.HgAA6kqj8wo- .DialogDropDown_CurrentDisplay{font-weight:700;font-size:17px;font-stretch:var(--rl-width);color:var(--rl-text)}
+.O5lPglDeCIk- .k1lnPXZhBOg-{font-weight:400;text-transform:none;letter-spacing:0;color:var(--rl-text-2)}
+.tG7qCineEyU-{opacity:0}
+.mWdALOLaxxc-,.mWdALOLaxxc- img{border-radius:var(--rl-radius)}
+.MT95s3XfSEU-{background:none!important}
+.uSTq2c5RP68- div.g94c1CBeTlQ-{font-weight:600;color:var(--rl-text)}
+.muOqHbgrcmc-,.muOqHbgrcmc- img{border-radius:8px}
+
+.mddqIlScOcI-,.l-LiNZMxAiU-,.l-LiNZMxAiU- span{color:var(--rl-text-2)!important}
+
+/* Friends counter and footer */
+.zxdpjCqJYFQ-,.XdrecRFvT7Y-,.qg0CaUcZgx0-{color:var(--rl-text-2)}
+
+/* Scrollbars */
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border:3px solid transparent;background-clip:padding-box;border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background-color:rgba(255,255,255,.4)}

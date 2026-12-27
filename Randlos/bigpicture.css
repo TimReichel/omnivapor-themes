@@ -1,0 +1,39 @@
+/* Big Picture: same background and same signs as in the library. Sizes and spacing stay, they are made for the controller. */
+:root{
+  --rl-ground:#0c0d0f; --rl-surface:rgba(255,255,255,.055); --rl-surface-light:rgba(255,255,255,.1);
+  --rl-text:#f3f3f1; --rl-text-2:#b4b7bc; --rl-accent:#f3f3f1; --rl-accent-light:#fff; --rl-radius:10px; --rl-width:112%;
+  --font-family:"Randlos","Motiva Sans","Noto Sans",Helvetica,sans-serif;
+}
+body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
+
+/* Background, header and footer, side menus */
+.Atj4xeM5i3U-._0ndGx7c-LXc-,._8QvqF6UdRHA-.SzR4WgRoqNI-{background:var(--rl-ground)}
+.fWRX0yh9hj0-::before,._7byyHZsSfW4-{background-color:rgba(12,13,15,.72)}
+.fWRX0yh9hj0-.ohwv1LXybu8-,._7byyHZsSfW4-._5mYUk7reqcQ-,._7byyHZsSfW4-.oLvmrIFWfh8-{background-color:var(--rl-ground)}
+._7byyHZsSfW4-{border-image:none;border-color:transparent}
+.cTzdmBsj0u8-,.QC-urYkMmYw-,.S9uF3-TfYek-,.fWRX0yh9hj0-._7b1wTTNhYNc-{background:var(--rl-ground)}
+.cTzdmBsj0u8-{box-shadow:1px 0 rgba(255,255,255,.08)}
+.QC-urYkMmYw-{box-shadow:-1px 0 rgba(255,255,255,.08)}
+
+/* Main menu: the current page looks like the selection in the library, the focus keeps a surface of its own */
+.K8qCeOKfwRI-{border-radius:9px;box-sizing:border-box;width:calc(100% - 32px);padding-inline:12px}
+.K8qCeOKfwRI- .qoFVlqx8dbI-{background:var(--rl-accent);left:-8px;width:4px!important}
+.K8qCeOKfwRI- .niyvQOS3y0E-{font-weight:600}
+
+/* Headings and tabs */
+.y9ShD0nWsSA-,.S9uF3-TfYek-{font-weight:700;font-stretch:var(--rl-width);color:var(--rl-text)}
+._9wgVBRkm6zw-,.lEqqqt0n--k- .DialogControlsSectionHeader,.lEqqqt0n--k- .DialogSubHeader{text-transform:none;letter-spacing:0;color:var(--rl-text-2)}
+.ClGEWqq4TSI-{text-transform:none;letter-spacing:0;font-size:14px;border-radius:8px}
+
+/* Play button: light at rest, a light ring with focus */
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-,.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover,.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-.gpfocus{background:var(--rl-accent)!important;color:var(--rl-ground)!important;text-shadow:none}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-.gpfocus{background:var(--rl-accent-light)!important;box-shadow:0 0 0 3px var(--rl-ground),0 0 0 6px var(--rl-text)!important}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-::after{display:none}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- .YlC8r-Sh-6g-{color:var(--rl-ground)!important;font-weight:700}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg,.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg *{fill:var(--rl-ground)!important;color:var(--rl-ground)!important}
+
+.BasicUI .KdVXoRuMVqo-{border-radius:8px}
+
+/* Settings and cards */
+.kwxrGJQL5-4-{border-radius:8px}
+.mWdALOLaxxc-,.mWdALOLaxxc- img,.Ga0gQQGsqjc-,.Ga0gQQGsqjc- img{border-radius:var(--rl-radius)}

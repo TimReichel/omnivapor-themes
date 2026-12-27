@@ -1,0 +1,3 @@
+/* Friends list and chat. The colors for online and in game stay. */
+body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important;border-radius:0!important}
+body,.friendsui-container{background:var(--ph-ground)!important}

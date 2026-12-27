@@ -1,0 +1,65 @@
+/* Olive: the green Steam of 2004. Flat olive surfaces, raised edges, small Tahoma, yellow for what is selected. Color values are in values.css. */
+body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important;border-radius:0!important}
+
+/* One surface for title bar, sidebar and footer */
+.q3O-Z2poN58-,.d6lC1DgobB8-,._1vRnipgcEJM-,.jsz9DAW75D8-,.OMX-rn-oGME-,._--1xTZwIX4E-{background:var(--ol-ground)!important}
+.OnJ8dHEJeWk-,._5vCM-W9orgY-{background:var(--ol-ground)}
+
+/* Main navigation */
+._9i6wly5eFP8- ._7Ncqx72nJZs-{text-transform:none;font-size:14px;font-weight:400;letter-spacing:0;color:var(--ol-text-2)}
+._9i6wly5eFP8-:hover ._7Ncqx72nJZs-{color:#fff}
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-{color:var(--ol-accent);text-shadow:none;font-weight:700}
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-::after{background:var(--ol-accent);height:1px;margin-top:2px}
+
+/* Sidebar */
+.B9s47JCLQwQ-{background:var(--ol-ground)!important;box-shadow:var(--ol-out)!important}
+.B9s47JCLQwQ- .ABwOYJ-0s1c-{opacity:0}
+.RcfQhG7l5pc-,.jMO7czlJARs-{background:var(--ol-well)!important;box-shadow:var(--ol-in)!important}
+.MSDmMwRUhl8-{background:none!important}
+._4QGmbBWRPhs-{text-transform:none;letter-spacing:0;font-size:12px;font-weight:700;color:var(--ol-accent)}
+.ESzo3D8iDho-{color:var(--ol-text-2)!important}
+.-RwMs73Mz64-,.-RwMs73Mz64- span{font-size:12px}
+.-RwMs73Mz64- span{color:var(--ol-text)}
+.-RwMs73Mz64-:hover{background-color:var(--ol-raised)}
+.ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64-:hover{background-color:var(--ol-select)!important;box-shadow:none}
+.ODPRTCMa5g0-.-RwMs73Mz64- span{color:#fff!important}
+
+/* Game page */
+.xOfwJtO8ewM-,.CejrUD0B-k8-{background:var(--ol-ground)!important}
+.oAbYPcN6xMk-.EqH7klwhYE0-:not(.ArI6ZTmOyrU-),.oAbYPcN6xMk-.ArI6ZTmOyrU-{opacity:0}
+.Rj-AgYx4Awo- .PbWfCuawz0Q-{backdrop-filter:none;background:none}
+._1SWAgrbh1FA-.nXL8r1X8zLo-,.Lh7dHPO6x9M- ._1SWAgrbh1FA-.nXL8r1X8zLo-{background:var(--ol-ground);backdrop-filter:none;box-shadow:var(--ol-out)}
+.D9tzc6towgs-,.jwmOqyEZJ3c-{background:none!important}
+
+/* Play button: raised, pressed when clicked */
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-,:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--ol-raised)!important;color:#fff!important;box-shadow:var(--ol-out)!important;text-shadow:none!important}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--ol-select)!important}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:active{box-shadow:var(--ol-in)!important}
+.ucMtLnTJ6s4- .YlC8r-Sh-6g-{text-transform:none;letter-spacing:0;font-weight:700;font-size:16px}
+
+/* Figures next to the play button */
+.uTs6uvkNsJc-{text-transform:none;letter-spacing:0;font-size:11px;color:var(--ol-text-2)}
+._2a1N51LfkC0-{color:var(--ol-text)!important;font-size:12px}
+
+/* Cards: sunken wells */
+.EbDIB4Z1fD4-.zWuReAvfrRg-,.mODD0iSWLEQ-,._3hcvNUmPUSU-{background:var(--ol-well)!important;border-image:none;border-color:transparent;box-shadow:var(--ol-in)}
+.ZuNCnLlCLBQ-,.xHIANR30EtQ-{background:none!important;box-shadow:none!important}
+.ZuNCnLlCLBQ-:hover{background:var(--ol-raised)!important}
+.dK5e9X-GnA8- .EbDIB4Z1fD4-.zWuReAvfrRg-{background:none!important;box-shadow:none}
+.xtBr-L5Owus- .JGvla4ojsWc-,.JGvla4ojsWc-{text-transform:none;letter-spacing:0;font-size:13px;font-weight:700;color:var(--ol-accent)}
+.xtBr-L5Owus-.l03g-bF3byg-,.A7rEq-tpG-s-{text-transform:none!important;letter-spacing:0;font-size:12px;color:var(--ol-text-2)}
+._6vLkF4KcrXg-,._6-wHo76az40-{font-weight:700;color:var(--ol-text)}
+
+/* Library home */
+.txLryFC2Jig-,.-Jz-lDb1AVM-,._4jbG0oe2QO4-{background:var(--ol-ground)!important}
+.tnPNdVoAYFw-,.HgAA6kqj8wo- .DialogDropDown_CurrentDisplay{font-weight:700;font-size:13px;color:var(--ol-accent)}
+.O5lPglDeCIk- .k1lnPXZhBOg-{text-transform:none;letter-spacing:0;color:var(--ol-text-2)}
+.tG7qCineEyU-{opacity:0}
+.MT95s3XfSEU-{background:none!important}
+.uSTq2c5RP68- div.g94c1CBeTlQ-{font-weight:700;color:var(--ol-text)}
+.mddqIlScOcI-,.l-LiNZMxAiU-,.l-LiNZMxAiU- span,.zxdpjCqJYFQ-,.XdrecRFvT7Y-,.qg0CaUcZgx0-{color:var(--ol-text-2)!important}
+
+::selection{background:var(--ol-select);color:#fff}
+::-webkit-scrollbar{width:16px;height:16px}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:var(--ol-well)}
+::-webkit-scrollbar-thumb{background:var(--ol-ground);box-shadow:var(--ol-out)}

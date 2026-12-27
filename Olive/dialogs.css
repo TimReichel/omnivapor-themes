@@ -1,0 +1,6 @@
+/* Menus, dialogs and settings */
+.DialogBody,.DialogHeader,.DialogContent_InnerWidth{color:var(--ol-text)}
+.DialogContent,.ModalPosition_Content{background:var(--ol-ground)!important}
+.DialogInput,.DialogTextInputBase,.DialogDropDown{background:var(--ol-well);color:var(--ol-text);border-radius:0;box-shadow:var(--ol-in)}
+.DialogButton{border-radius:0}
+.DialogButton.Primary:not(.Disabled){background:var(--ol-select)!important;color:#fff!important}

@@ -1,0 +1,34 @@
+/* Big Picture: colors and signs as in the library. Sizes and spacing stay, they are made for the controller. */
+body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important;border-radius:0!important}
+
+/* Background, header and footer, side menus */
+.Atj4xeM5i3U-._0ndGx7c-LXc-,._8QvqF6UdRHA-.SzR4WgRoqNI-{background:var(--ol-ground)}
+.fWRX0yh9hj0-::before,._7byyHZsSfW4-{background-color:var(--ol-ground)}
+.fWRX0yh9hj0-.ohwv1LXybu8-,._7byyHZsSfW4-._5mYUk7reqcQ-,._7byyHZsSfW4-.oLvmrIFWfh8-{background-color:var(--ol-ground)}
+._7byyHZsSfW4-{border-image:none;border-color:transparent}
+.cTzdmBsj0u8-,.QC-urYkMmYw-,.S9uF3-TfYek-,.fWRX0yh9hj0-._7b1wTTNhYNc-{background:var(--ol-ground)}
+.cTzdmBsj0u8-{box-shadow:1px 0 var(--ol-dark)}
+.QC-urYkMmYw-{box-shadow:-1px 0 var(--ol-dark)}
+
+/* Main menu: the current page is marked, the focus keeps a surface of its own */
+.K8qCeOKfwRI-{border-radius:0;box-sizing:border-box;width:calc(100% - 32px);padding-inline:12px}
+.K8qCeOKfwRI- .qoFVlqx8dbI-{background:var(--ol-select);left:-8px;width:4px!important}
+.K8qCeOKfwRI- .niyvQOS3y0E-{font-weight:600}
+
+/* Headings and tabs */
+.y9ShD0nWsSA-,.S9uF3-TfYek-{font-weight:700;color:var(--ol-text)}
+._9wgVBRkm6zw-,.lEqqqt0n--k- .DialogControlsSectionHeader,.lEqqqt0n--k- .DialogSubHeader{text-transform:none;letter-spacing:0;color:var(--ol-text-2)}
+.ClGEWqq4TSI-{text-transform:none;letter-spacing:0;font-size:14px;border-radius:0}
+
+/* Play button: a ring with focus */
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-,.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover,.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-.gpfocus{background:var(--ol-select)!important;color:#fff!important;text-shadow:none}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-.gpfocus{background:var(--ol-select)!important;box-shadow:0 0 0 3px var(--ol-ground),0 0 0 6px var(--ol-text)!important}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-::after{display:none}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- .YlC8r-Sh-6g-{color:#fff!important;font-weight:700}
+.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg,.BasicUI :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg *{fill:#fff!important;color:#fff!important}
+
+.BasicUI .KdVXoRuMVqo-{border-radius:0}
+
+/* Settings and cards */
+.kwxrGJQL5-4-{border-radius:0}
+.mWdALOLaxxc-,.mWdALOLaxxc- img,.Ga0gQQGsqjc-,.Ga0gQQGsqjc- img{border-radius:0}

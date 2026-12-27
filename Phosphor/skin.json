@@ -1,0 +1,65 @@
+{
+  "name": "Phosphor",
+  "author": "Tim",
+  "description": "Steam as a terminal: monospace, lines instead of surfaces, one glowing color on black.",
+  "version": "1.0",
+  "UseDefaultPatches": true,
+  "Conditions": {
+    "Color": {
+      "description": "The color of the screen",
+      "default": "Green",
+      "values": {
+        "Green": {},
+        "Amber": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-amber.css"
+          }
+        },
+        "Ice": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "color-ice.css"
+          }
+        }
+      }
+    },
+    "Scanlines": {
+      "description": "Fine dark lines across the Steam window, like on an old monitor",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "scanlines.css"
+          }
+        },
+        "no": {}
+      }
+    }
+  },
+  "Patches": [
+    {
+      "MatchRegexString": ".GamepadMode",
+      "TargetCss": "bigpicture.custom.css"
+    },
+    {
+      "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+      "TargetCss": "store.css"
+    },
+    {
+      "MatchRegexString": "https://steamcommunity\\.com/.*",
+      "TargetCss": "community.css"
+    }
+  ]
+}

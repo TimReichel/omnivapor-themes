@@ -1,0 +1,9 @@
+/* Color values of the theme */
+:root{
+  --au-ground:#0b1020; --au-1:#1c6b74; --au-2:#5a3a9c; --au-3:#a13d78;
+  --au-pane:rgba(255,255,255,.075); --au-pane-light:rgba(255,255,255,.14); --au-edge:rgba(255,255,255,.13); --au-menu:#1c2036;
+  --au-text:#f4f5fb; --au-text-2:#bfc5dc; --au-accent:#8ff0d2; --au-ink:#0a1a1c; --au-radius:18px;
+  --au-sky:radial-gradient(70% 80% at 8% 0%,var(--au-1),transparent 70%),radial-gradient(65% 75% at 95% 12%,var(--au-2),transparent 72%),radial-gradient(70% 65% at 75% 108%,var(--au-3),transparent 70%),var(--au-ground);
+  --steam-blue-text:#8ff0d2; --steam-blue-surface:#3b8f88; --steam-blue-light:#46a39a; --steam-blue-deep:#2a6a69;
+  --font-family:"Aurora Sans","Motiva Sans","Noto Sans",Helvetica,sans-serif;
+}

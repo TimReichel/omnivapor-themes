@@ -1,3 +1,11 @@
 /* Friends list and chat. The colors for online and in game stay. */
 body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important;border-radius:0!important}
-body,.friendsui-container{background:var(--ol-ground)!important}
+.friendsui-container,.friendlist,.chatDialogs,.chatWindow{background:var(--ol-ground)!important}
+.friendListHeaderContainer,.chatWindow .chatHeader,.chatWindow.SingleUserChat .chatHeader{background:var(--ol-well)!important}
+.friendsListSectionTitle{background:none;color:var(--ol-accent);text-transform:none;letter-spacing:0}
+.FriendsListContent .friendlistListContainer .friendGroup.onlineFriends,.FriendsListContent .friendlistListContainer .friendGroup.offlineFriends{background:none;border-top-color:var(--ol-dark)}
+.chatBody .InnerChatTab,.chatBody .ChatBodyControls .InnerChatTabs .InnerChatTab{background:none;color:var(--ol-text-2)}
+.chatBody .ChatBodyControls .InnerChatTabs .InnerChatTab.Active{background:var(--ol-select);color:#fff}
+.JFSzUCtMXFw-{background:var(--ol-ground)!important;box-shadow:var(--ol-out)}
+._76JQCA2LSJ0-{color:var(--ol-text);border-color:transparent!important}
+._76JQCA2LSJ0-:not(.disabled):hover{background:var(--ol-select)!important;color:#fff!important}

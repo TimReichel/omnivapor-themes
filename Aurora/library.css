@@ -1,16 +1,26 @@
-/* Aurora: frosted panes in front of a slow gradient. Color values are in values.css. */
+/* Aurora: clear panes in front of a color gradient. Color values are in values.css. */
 body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
 
 /* The gradient belongs to the window, everything in front of it is clear */
-.q3O-Z2poN58-,.d6lC1DgobB8-,._1vRnipgcEJM-,.jsz9DAW75D8-,.OMX-rn-oGME-,._--1xTZwIX4E-,.OnJ8dHEJeWk-,._5vCM-W9orgY-,.xOfwJtO8ewM-,.CejrUD0B-k8-,.txLryFC2Jig-,.-Jz-lDb1AVM-,._4jbG0oe2QO4-{background:none!important}
+body,.q3O-Z2poN58-{background:var(--au-sky)!important}
+.d6lC1DgobB8-,._1vRnipgcEJM-,.jsz9DAW75D8-,.OMX-rn-oGME-,._--1xTZwIX4E-,.OnJ8dHEJeWk-,._5vCM-W9orgY-,.xOfwJtO8ewM-,.CejrUD0B-k8-,.txLryFC2Jig-,.-Jz-lDb1AVM-,._4jbG0oe2QO4-{background:none!important}
 
 /* Main navigation */
 ._9i6wly5eFP8- ._7Ncqx72nJZs-{text-transform:none;font-size:17px;font-weight:500;letter-spacing:0;color:var(--au-text-2)}
 ._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-{color:var(--au-text);text-shadow:none}
 ._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-::after{background:var(--au-accent);height:3px;border-radius:2px;margin-top:2px}
 
+/* Without a connection, store and community are switched off */
+._9i6wly5eFP8-.bCgE577BMXA- ._7Ncqx72nJZs-{color:var(--au-text-2);opacity:.6}
+.ytSNyYnMij4-:not(:hover),.QrVkgXNtTlA-{color:var(--au-text-2)}
+/* Lines between the areas */
+.O6-bj2KvXcU-{background:var(--au-edge)!important}
+.Ts7QPz3pNsA-{border-color:var(--au-edge)!important}
+._--1xTZwIX4E-{box-shadow:inset 0 1px var(--au-edge)!important}
+
 /* Sidebar */
 .B9s47JCLQwQ-,.RcfQhG7l5pc-,.jMO7czlJARs-{background:var(--au-pane)!important;border-radius:12px;overflow:hidden}
+.RcfQhG7l5pc-{border-radius:12px!important}
 .B9s47JCLQwQ- .ABwOYJ-0s1c-{opacity:0}
 .MSDmMwRUhl8-{background:none!important}
 ._4QGmbBWRPhs-{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600;color:var(--au-text)}
@@ -20,6 +30,8 @@ body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
 .ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64-:hover{background-color:rgba(255,255,255,.2)!important;box-shadow:inset 0 0 0 1px var(--au-edge)}
 .ODPRTCMa5g0-.-RwMs73Mz64- span{color:#fff!important;font-weight:600}
 .GGW11AtKLLk- img{border-radius:6px}
+
+.ODPRTCMa5g0-.-RwMs73Mz64- :hover{background-color:transparent!important}
 
 /* Game page */
 .oAbYPcN6xMk-:not(.EqH7klwhYE0-){mask-image:linear-gradient(#000 55%,transparent)}
@@ -55,6 +67,8 @@ body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
 .xtBr-L5Owus-.l03g-bF3byg-,.A7rEq-tpG-s-{text-transform:none!important;letter-spacing:0;color:var(--au-text-2)}
 ._6vLkF4KcrXg-,._6-wHo76az40-{font-weight:600;color:var(--au-text)}
 .OGViVfMoivg- img{border-radius:12px}
+
+.BkYwzsc5k-w- ._3SZtknmYAk4-:not(:hover,:focus-within,.WRThY3KsoNQ-) .ZoCZEWLduxk-{color:var(--au-text-2)}
 
 /* Library home */
 .tnPNdVoAYFw-,.HgAA6kqj8wo- .DialogDropDown_CurrentDisplay{font-weight:600;font-size:19px;color:var(--au-text)}

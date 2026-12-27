@@ -5,3 +5,4 @@
 .game_area_purchase_game,.game_area_purchase_game.demo_above_purchase{background:none!important;box-shadow:inset 0 0 0 1px var(--ph-line);border-radius:0}
 h2.gradientbg,.game_area_description h2,.game_page_autocollapse h2,.block_header{background:none!important;letter-spacing:0}
 .game_header_image_full,.highlight_player_item,.highlight_screenshot img,.glance_tags .app_tag,.popular_tags .app_tag,.search_result_row,.tab_item{border-radius:0}
+.glance_tags .app_tag{font-size:10px;padding-inline:5px}

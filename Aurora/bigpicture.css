@@ -2,7 +2,7 @@
 body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
 
 /* Background, header and footer, side menus */
-.Atj4xeM5i3U-._0ndGx7c-LXc-,._8QvqF6UdRHA-.SzR4WgRoqNI-{background:var(--au-ground)}
+.Atj4xeM5i3U-._0ndGx7c-LXc-,._8QvqF6UdRHA-.SzR4WgRoqNI-{background:var(--au-sky)}
 .fWRX0yh9hj0-::before,._7byyHZsSfW4-{background-color:var(--au-ground)}
 .fWRX0yh9hj0-.ohwv1LXybu8-,._7byyHZsSfW4-._5mYUk7reqcQ-,._7byyHZsSfW4-.oLvmrIFWfh8-{background-color:var(--au-ground)}
 ._7byyHZsSfW4-{border-image:none;border-color:transparent}
@@ -32,3 +32,6 @@ body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
 /* Settings and cards */
 .kwxrGJQL5-4-{border-radius:12px}
 .mWdALOLaxxc-,.mWdALOLaxxc- img,.Ga0gQQGsqjc-,.Ga0gQQGsqjc- img{border-radius:16px}
+
+/* Game page */
+.BasicUI .xOfwJtO8ewM-,.xOfwJtO8ewM-{background:none!important}

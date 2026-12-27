@@ -1,7 +1,7 @@
 {
   "name": "Aurora",
   "author": "Tim",
-  "description": "Frosted panes in front of a soft color gradient.",
+  "description": "Clear panes in front of a soft color gradient.",
   "version": "1.0",
   "UseDefaultPatches": true,
   "Conditions": {

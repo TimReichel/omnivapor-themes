@@ -1,3 +1,11 @@
 /* Friends list and chat. The colors for online and in game stay. */
 body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
-body,.friendsui-container{background:var(--au-sky)!important}
+.friendsui-container,.friendlist,.chatDialogs,.chatWindow{background:var(--au-sky) fixed!important}
+.friendListHeaderContainer,.chatWindow .chatHeader,.chatWindow.SingleUserChat .chatHeader{background:rgba(255,255,255,.04)!important}
+.friendsListSectionTitle{background:none;color:var(--au-text);text-transform:none;letter-spacing:0}
+.FriendsListContent .friendlistListContainer .friendGroup.onlineFriends,.FriendsListContent .friendlistListContainer .friendGroup.offlineFriends{background:none;border-top-color:var(--au-edge)}
+.chatBody .InnerChatTab,.chatBody .ChatBodyControls .InnerChatTabs .InnerChatTab{background:none;color:var(--au-text-2)}
+.chatBody .ChatBodyControls .InnerChatTabs .InnerChatTab.Active{background:var(--au-pane-light);color:#fff}
+.JFSzUCtMXFw-{background:var(--au-menu)!important;box-shadow:0 0 0 1px var(--au-edge),0 12px 40px rgba(0,0,0,.45)}
+._76JQCA2LSJ0-{color:var(--au-text);border-color:transparent!important}
+._76JQCA2LSJ0-:not(.disabled):hover{background:var(--au-pane-light)!important;color:#fff!important}

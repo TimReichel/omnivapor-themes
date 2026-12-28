@@ -26,6 +26,8 @@ body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
 .-RwMs73Mz64-:hover{background-color:var(--rl-surface)}
 .ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64-:hover{background-color:var(--rl-accent)!important;box-shadow:none}
 .ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64- span{color:var(--rl-ground)!important;font-weight:600}
+/* Steam colors the content of the selected game grey while the mouse is over it */
+.ODPRTCMa5g0-.-RwMs73Mz64- :hover{background-color:transparent!important}
 .GGW11AtKLLk- img{border-radius:4px}
 
 /* Game page: the picture fades into the background without an edge */

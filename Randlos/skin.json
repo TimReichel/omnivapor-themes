@@ -2,7 +2,7 @@
   "name": "Randlos",
   "author": "Tim",
   "description": "Dark, calm, uncluttered. The game art provides the color.",
-  "version": "1.4",
+  "version": "1.4.1",
   "UseDefaultPatches": true,
   "Conditions": {
     "Accent color": {

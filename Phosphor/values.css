@@ -1,0 +1,8 @@
+/* Color values of the theme */
+:root{
+  --ph-hue:145; --ph-chroma:.19;
+  --ph-bright:oklch(.88 var(--ph-chroma) var(--ph-hue)); --ph-text:oklch(.8 calc(var(--ph-chroma)*.62) var(--ph-hue)); --ph-dim:oklch(.62 calc(var(--ph-chroma)*.5) var(--ph-hue));
+  --ph-line:oklch(.36 calc(var(--ph-chroma)*.38) var(--ph-hue)); --ph-raised:oklch(.19 calc(var(--ph-chroma)*.16) var(--ph-hue)); --ph-ground:oklch(.13 calc(var(--ph-chroma)*.08) var(--ph-hue));
+  --steam-blue-text:var(--ph-bright); --steam-blue-surface:oklch(.5 calc(var(--ph-chroma)*.7) var(--ph-hue)); --steam-blue-light:oklch(.57 calc(var(--ph-chroma)*.7) var(--ph-hue)); --steam-blue-deep:oklch(.38 calc(var(--ph-chroma)*.6) var(--ph-hue));
+  --font-family:"Phosphor Mono",Consolas,monospace;
+}

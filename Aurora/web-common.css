@@ -1,0 +1,13 @@
+/* Applies to store and community */
+@import "font.css";
+@import "values.css";
+html{background:var(--au-ground)}
+body{background:var(--au-sky) fixed!important}
+body,body *:not(code,pre,kbd,pre *){font-family:var(--font-family)!important}
+::selection{background:var(--au-accent);color:var(--au-ink)}
+div#global_header .menuitem.supernav_active{background:none;color:var(--au-accent)}
+div#global_header .menuitem.supernav_active::after{background:var(--au-accent)}
+/* Buttons: all equally round. Green for buying and discounts stays. */
+.btn_small,.btn_medium,.btn_large,.btnv6_blue_hoverfade,.btnv6_blue_hoverfade>span,.btn_medium>span,.btn_small>span,.btn_large>span,.btn_green_steamui,.btn_green_steamui>span,.game_purchase_action_bg,.DialogButton{border-radius:14px!important}
+.btnv6_blue_hoverfade:not(.btn_disabled):hover,.btnv6_blue_hoverfade:not(.btn_disabled):hover>span{background:var(--steam-blue-surface)!important;color:#fff!important}
+a:focus-visible,button:focus-visible{outline-color:var(--au-accent)}

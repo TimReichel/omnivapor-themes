@@ -5,6 +5,9 @@ Themes for the Steam client. You need [Omnivapor](https://github.com/TimReichel/
 | Theme | Look | Needs |
 | --- | --- | --- |
 | [Randlos](Randlos) | Dark and calm: near-black surfaces without a blue tint, one continuous background, the game art provides the color. Covers library, Big Picture, store and community. | Omnivapor 0.10 |
+| [Phosphor](Phosphor) | An old terminal: monospace, lines instead of surfaces, one glowing color on black (green, amber or ice). Covers library, Big Picture, store and community. | Omnivapor 0.10 |
+| [Aurora](Aurora) | Clear panes with round corners in front of a color gradient (northern lights, sunset or deep sea). Covers library, Big Picture, store and community. | Omnivapor 0.10 |
+| [Olive](Olive) | The olive green Steam of 2004: flat surfaces, raised edges, small type. Covers library, Big Picture, store and community. | Omnivapor 0.10 |
 
 ## Install
 1. Download the theme's zip file from the [releases](../../releases).

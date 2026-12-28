@@ -1,0 +1,21 @@
+/* Menus */
+.JFSzUCtMXFw-,.tWKaLgB0owM-,.AWM2T-sfNd0-._DialogInputContainer{background:var(--au-menu)!important;border-radius:10px;box-shadow:0 0 0 1px var(--au-edge),0 12px 40px rgba(0,0,0,.45)!important}
+html._75X6HzwBhoc- .JFSzUCtMXFw-{box-shadow:inset 0 0 0 1px var(--au-edge)!important}
+._76JQCA2LSJ0-{color:var(--au-text);border-color:transparent!important;border-radius:10px}
+._76JQCA2LSJ0-:not(.disabled):hover,._76JQCA2LSJ0-._1Zkw8Hwe0PE-:not(.disabled),.S7ceo4XABGY-:hover,.S7ceo4XABGY-:focus{background:var(--au-pane-light)!important;color:#fff!important}
+.DesktopUI ._76JQCA2LSJ0-.disabled,._76JQCA2LSJ0-.disabled{color:var(--au-text-2);opacity:.6}
+.DfVfulWxy6w-,.M7uVqMs0JHM-,._6EcAt68TpgY-,.usWbR5RpYUc-{background:var(--au-menu);color:var(--au-text);border-radius:10px;box-shadow:0 0 0 1px var(--au-edge),0 12px 40px rgba(0,0,0,.45)}
+
+/* Dialogs and settings */
+.ModalPosition_Content,.DialogContent,.OrbQbwXDhqM-{background:var(--au-menu)!important;color:var(--au-text)}
+div.ModalPosition_TopBar{background:var(--au-accent)}
+.WGEaJmueUJc-{background:rgba(255,255,255,.04)}
+.WGEaJmueUJc- .mdeQw3IBiT0-{color:var(--au-text);text-transform:none;font-size:15px;font-weight:600}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-{color:var(--au-text-2);text-transform:none}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-:hover,.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-._7tnBrOVeP24-{color:var(--au-text)}
+.DialogHeader,.DialogSubHeader,.DialogControlsSectionHeader{color:var(--au-text)!important;text-transform:none;letter-spacing:0}
+.DialogBody,.DialogBodyText,.DialogLabel{color:var(--au-text)}
+.DialogInput,.DialogTextInputBase,.DialogDropDown{background-color:var(--au-pane);color:var(--au-text);border-radius:10px;box-shadow:inset 0 0 0 1px var(--au-edge)}
+.jMO7czlJARs- .DialogInput,.jMO7czlJARs- .DialogTextInputBase,.tnPNdVoAYFw- .DialogDropDown,.HgAA6kqj8wo- .DialogDropDown,.O5lPglDeCIk- .DialogDropDown{background-color:transparent;box-shadow:none}
+.DialogButton:not(.Primary){color:var(--au-text);border-radius:10px;background:var(--au-pane-light);box-shadow:none}
+.DialogButton.Primary:not(.Disabled){border-radius:10px;background:var(--au-accent)!important;color:var(--au-ink)!important;box-shadow:none}

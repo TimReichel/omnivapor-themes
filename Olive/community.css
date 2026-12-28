@@ -1,0 +1,9 @@
+@import "omnivapor:recolored";
+@import "web-common.css";
+.apphub_HeaderBottomBG{background-image:none!important;background-color:var(--ol-well)}
+.discussionSearchTextContainer,.discussionSearchTextContainer::before{background-image:none!important}
+.discussionSearchTextContainer{background:var(--ol-well)!important;box-shadow:var(--ol-in)}
+.rightbox_list_selection_background{background:var(--ol-well)!important}
+.rightbox{background:var(--ol-well)!important;box-shadow:var(--ol-in)}
+.forum_paging_summary,.rightbox_list_header,.rightbox_list_header *,.discussionSearchText::placeholder{color:var(--ol-text-2)!important}
+.discussionSearchText{color:inherit}

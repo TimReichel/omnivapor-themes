@@ -1,0 +1,50 @@
+{
+  "name": "Aurora",
+  "author": "Tim",
+  "description": "Clear panes in front of a soft color gradient.",
+  "version": "1.0",
+  "UseDefaultPatches": true,
+  "Conditions": {
+    "Sky": {
+      "description": "The gradient and the color of buttons and selection",
+      "default": "Northern lights",
+      "values": {
+        "Northern lights": {},
+        "Sunset": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "sky-sunset.css"
+          }
+        },
+        "Deep sea": {
+          "TargetCss": {
+            "affects": [
+              ".*",
+              "https://store\\.steampowered\\.com/.*",
+              "https://steamcommunity\\.com/.*"
+            ],
+            "src": "sky-deepsea.css"
+          }
+        }
+      }
+    }
+  },
+  "Patches": [
+    {
+      "MatchRegexString": ".GamepadMode",
+      "TargetCss": "bigpicture.custom.css"
+    },
+    {
+      "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+      "TargetCss": "store.css"
+    },
+    {
+      "MatchRegexString": "https://steamcommunity\\.com/.*",
+      "TargetCss": "community.css"
+    }
+  ]
+}

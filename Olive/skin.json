@@ -1,0 +1,21 @@
+{
+  "name": "Olive",
+  "author": "Tim",
+  "description": "The olive green Steam of 2004: flat surfaces, raised edges, small type.",
+  "version": "1.0",
+  "UseDefaultPatches": true,
+  "Patches": [
+    {
+      "MatchRegexString": ".GamepadMode",
+      "TargetCss": "bigpicture.custom.css"
+    },
+    {
+      "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+      "TargetCss": "store.css"
+    },
+    {
+      "MatchRegexString": "https://steamcommunity\\.com/.*",
+      "TargetCss": "community.css"
+    }
+  ]
+}

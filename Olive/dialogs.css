@@ -1,0 +1,21 @@
+/* Menus */
+.JFSzUCtMXFw-,.tWKaLgB0owM-,.AWM2T-sfNd0-._DialogInputContainer{background:var(--ol-ground)!important;border-radius:0;box-shadow:var(--ol-out)!important}
+html._75X6HzwBhoc- .JFSzUCtMXFw-{box-shadow:var(--ol-in)!important}
+._76JQCA2LSJ0-{color:var(--ol-text);border-color:transparent!important;border-radius:0}
+._76JQCA2LSJ0-:not(.disabled):hover,._76JQCA2LSJ0-._1Zkw8Hwe0PE-:not(.disabled),.S7ceo4XABGY-:hover,.S7ceo4XABGY-:focus{background:var(--ol-select)!important;color:#fff!important}
+.DesktopUI ._76JQCA2LSJ0-.disabled,._76JQCA2LSJ0-.disabled{color:var(--ol-text-2);opacity:.6}
+.DfVfulWxy6w-,.M7uVqMs0JHM-,._6EcAt68TpgY-,.usWbR5RpYUc-{background:var(--ol-ground);color:var(--ol-text);border-radius:0;box-shadow:var(--ol-out)}
+
+/* Dialogs and settings */
+.ModalPosition_Content,.DialogContent,.OrbQbwXDhqM-{background:var(--ol-ground)!important;color:var(--ol-text)}
+div.ModalPosition_TopBar{background:var(--ol-select)}
+.WGEaJmueUJc-{background:var(--ol-well)}
+.WGEaJmueUJc- .mdeQw3IBiT0-{color:var(--ol-accent);text-transform:none;font-size:15px;font-weight:600}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-{color:var(--ol-text-2);text-transform:none}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-:hover,.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-._7tnBrOVeP24-{color:var(--ol-accent)}
+.DialogHeader,.DialogSubHeader,.DialogControlsSectionHeader{color:var(--ol-accent)!important;text-transform:none;letter-spacing:0}
+.DialogBody,.DialogBodyText,.DialogLabel{color:var(--ol-text)}
+.DialogInput,.DialogTextInputBase,.DialogDropDown{background-color:var(--ol-well);color:var(--ol-text);border-radius:0;box-shadow:var(--ol-in)}
+.jMO7czlJARs- .DialogInput,.jMO7czlJARs- .DialogTextInputBase,.tnPNdVoAYFw- .DialogDropDown,.HgAA6kqj8wo- .DialogDropDown,.O5lPglDeCIk- .DialogDropDown{background-color:transparent;box-shadow:none}
+.DialogButton:not(.Primary){color:var(--ol-text);border-radius:0;background:var(--ol-raised);box-shadow:var(--ol-out)}
+.DialogButton.Primary:not(.Disabled){border-radius:0;background:var(--ol-select)!important;color:#fff!important;box-shadow:none}

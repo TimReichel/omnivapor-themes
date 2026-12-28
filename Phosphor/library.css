@@ -1,0 +1,78 @@
+/* Phosphor: Steam as a terminal. Lines instead of surfaces, one color, no round corners. Color values are in values.css. */
+body,body *{font-family:var(--font-family)!important;border-radius:0!important}
+body{background-color:var(--ph-ground)}
+
+/* One ground for title bar, sidebar and footer, separated by lines */
+.q3O-Z2poN58-,.d6lC1DgobB8-,._1vRnipgcEJM-,.jsz9DAW75D8-,.OMX-rn-oGME-,._--1xTZwIX4E-{background:var(--ph-ground)!important}
+.OnJ8dHEJeWk-,._5vCM-W9orgY-{background:var(--ph-ground)}
+
+/* Main navigation */
+._9i6wly5eFP8- ._7Ncqx72nJZs-{text-transform:lowercase;font-size:15px;font-weight:500;letter-spacing:0;color:var(--ph-dim)}
+._9i6wly5eFP8-:hover ._7Ncqx72nJZs-{color:var(--ph-text)}
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-{color:var(--ph-bright);text-shadow:0 0 12px var(--ph-steady-glow,transparent);font-weight:700}
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-::after{background:var(--ph-bright);height:2px;margin-top:2px}
+
+/* Without a connection, store and community are switched off */
+._9i6wly5eFP8-.bCgE577BMXA- ._7Ncqx72nJZs-{color:var(--ph-dim);opacity:.6}
+.ytSNyYnMij4-:not(:hover),.QrVkgXNtTlA-{color:var(--ph-dim)}
+/* Lines between the areas */
+.O6-bj2KvXcU-{background:var(--ph-line)!important}
+.Ts7QPz3pNsA-{border-color:var(--ph-line)!important}
+._--1xTZwIX4E-{box-shadow:inset 0 1px var(--ph-line)!important}
+
+/* Sidebar */
+.B9s47JCLQwQ-,.RcfQhG7l5pc-,.jMO7czlJARs-{background:none!important;box-shadow:inset 0 0 0 1px var(--ph-line)!important}
+.B9s47JCLQwQ- .ABwOYJ-0s1c-{opacity:0}
+.MSDmMwRUhl8-{background:none!important}
+._4QGmbBWRPhs-{text-transform:lowercase;letter-spacing:0;font-size:12px;font-weight:700;color:var(--ph-bright)}
+.ESzo3D8iDho-{color:var(--ph-dim)!important}
+.-RwMs73Mz64-,.-RwMs73Mz64- span{font-size:12px}
+.-RwMs73Mz64- span{color:var(--ph-text)}
+.-RwMs73Mz64-:hover{background-color:var(--ph-raised)}
+.ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64-:hover{background-color:var(--ph-bright)!important;box-shadow:none}
+.ODPRTCMa5g0-.-RwMs73Mz64-,.ODPRTCMa5g0-.-RwMs73Mz64- span{color:var(--ph-ground)!important;font-weight:700}
+
+.ODPRTCMa5g0-.-RwMs73Mz64- :hover{background-color:transparent!important}
+
+/* Game page */
+.xOfwJtO8ewM-,.CejrUD0B-k8-{background:var(--ph-ground)!important}
+.oAbYPcN6xMk-.EqH7klwhYE0-:not(.ArI6ZTmOyrU-),.oAbYPcN6xMk-.ArI6ZTmOyrU-{opacity:0}
+.Rj-AgYx4Awo- .PbWfCuawz0Q-{backdrop-filter:none;background:none}
+._1SWAgrbh1FA-.nXL8r1X8zLo-,.Lh7dHPO6x9M- ._1SWAgrbh1FA-.nXL8r1X8zLo-{background:var(--ph-ground);backdrop-filter:none;box-shadow:inset 0 1px var(--ph-line),inset 0 -1px var(--ph-line)}
+.D9tzc6towgs-,.jwmOqyEZJ3c-{background:none!important}
+
+/* Play button: a solid block, the only one on the page */
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-,:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--ph-bright)!important;color:var(--ph-ground)!important;box-shadow:none!important;text-shadow:none!important}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--ph-text)!important}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- .YlC8r-Sh-6g-{color:var(--ph-ground)!important}
+.ucMtLnTJ6s4- .YlC8r-Sh-6g-{text-transform:lowercase;letter-spacing:0;font-weight:800;font-size:19px}
+:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg,:not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg *{fill:var(--ph-ground)!important;color:var(--ph-ground)!important}
+
+/* Figures next to the play button */
+.uTs6uvkNsJc-{text-transform:lowercase;letter-spacing:0;font-size:12px;color:var(--ph-dim)}
+._2a1N51LfkC0-{color:var(--ph-text)!important;font-size:13px}
+
+/* Cards: a line around them */
+.EbDIB4Z1fD4-.zWuReAvfrRg-,.mODD0iSWLEQ-,._3hcvNUmPUSU-{background:none!important;border-image:none;border-color:transparent;box-shadow:inset 0 0 0 1px var(--ph-line)}
+.ZuNCnLlCLBQ-,.xHIANR30EtQ-{background:none!important;box-shadow:none!important}
+.ZuNCnLlCLBQ-:hover{background:var(--ph-raised)!important}
+.xtBr-L5Owus- .JGvla4ojsWc-,.JGvla4ojsWc-{text-transform:lowercase;letter-spacing:0;font-size:14px;font-weight:700;color:var(--ph-bright)}
+.xtBr-L5Owus-.l03g-bF3byg-,.A7rEq-tpG-s-{text-transform:lowercase!important;letter-spacing:0;font-size:12px;color:var(--ph-dim)}
+._6vLkF4KcrXg-,._6-wHo76az40-{font-weight:700;color:var(--ph-text)}
+
+.BkYwzsc5k-w- ._3SZtknmYAk4-:not(:hover,:focus-within,.WRThY3KsoNQ-) .ZoCZEWLduxk-{color:var(--ph-dim)}
+
+/* Library home */
+.txLryFC2Jig-,.-Jz-lDb1AVM-,._4jbG0oe2QO4-{background:var(--ph-ground)!important}
+.tnPNdVoAYFw-,.HgAA6kqj8wo- .DialogDropDown_CurrentDisplay{font-weight:700;font-size:14px;text-transform:lowercase;color:var(--ph-bright)}
+.O5lPglDeCIk- .k1lnPXZhBOg-{text-transform:lowercase;letter-spacing:0;color:var(--ph-dim)}
+.tG7qCineEyU-{opacity:0}
+.MT95s3XfSEU-{background:none!important}
+.uSTq2c5RP68- div.g94c1CBeTlQ-{font-weight:700;color:var(--ph-text)}
+.mddqIlScOcI-,.l-LiNZMxAiU-,.l-LiNZMxAiU- span,.zxdpjCqJYFQ-,.XdrecRFvT7Y-,.qg0CaUcZgx0-{color:var(--ph-dim)!important}
+
+::selection{background:var(--ph-bright);color:var(--ph-ground)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--ph-line);border:3px solid var(--ph-ground)}
+::-webkit-scrollbar-thumb:hover{background:var(--ph-dim)}

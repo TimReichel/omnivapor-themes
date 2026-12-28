@@ -1,0 +1,8 @@
+/* Color values of the theme */
+:root{
+  --ol-ground:#434d3b; --ol-well:#353d2f; --ol-raised:#55634a; --ol-light:#7c8772; --ol-dark:#242a1f;
+  --ol-text:#e6ebdf; --ol-text-2:#bcc6b0; --ol-accent:#d9ca66; --ol-select:#958831;
+  --ol-out:inset 1px 1px var(--ol-light),inset -1px -1px var(--ol-dark); --ol-in:inset 1px 1px var(--ol-dark),inset -1px -1px var(--ol-light);
+  --steam-blue-text:#d9ca66; --steam-blue-surface:#7d7229; --steam-blue-light:#958831; --steam-blue-deep:#5f571f;
+  --font-family:Tahoma,Verdana,"DejaVu Sans",sans-serif;
+}
